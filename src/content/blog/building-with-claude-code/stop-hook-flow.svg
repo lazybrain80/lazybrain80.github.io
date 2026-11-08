@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#52606d"/>
+    </marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#d64545"/>
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3b6fd8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="500" fill="#ffffff"/>
+
+  <!-- Claude -->
+  <rect x="40" y="190" width="210" height="90" rx="12" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="145" y="228" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">Claude가</text>
+  <text x="145" y="254" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">턴을 끝내려 함</text>
+
+  <line x1="252" y1="235" x2="296" y2="235" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 판단: 이미 막았나 -->
+  <polygon points="390,165 480,235 390,305 300,235" fill="#ffffff" stroke="#52606d" stroke-width="1.5"/>
+  <text x="390" y="228" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">이미 한 번</text>
+  <text x="390" y="250" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">막았나?</text>
+
+  <!-- 예 → 종료 -->
+  <path d="M390 163 V80 H876" fill="none" stroke="#3b6fd8" stroke-width="2" marker-end="url(#ab)"/>
+  <text x="404" y="120" font-size="14" fill="#3b6fd8">예 · 루프 가드</text>
+
+  <!-- 아니오 → tsc -->
+  <line x1="482" y1="235" x2="546" y2="235" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+  <text x="490" y="222" font-size="14" fill="#52606d">아니오</text>
+
+  <rect x="550" y="190" width="200" height="90" rx="12" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="650" y="230" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">tsc --noEmit</text>
+  <text x="650" y="256" font-size="14" fill="#52606d" text-anchor="middle">타입 검사</text>
+
+  <!-- 통과 → 종료 -->
+  <path d="M650 188 V124 H876" fill="none" stroke="#3b6fd8" stroke-width="2" marker-end="url(#ab)"/>
+  <text x="664" y="160" font-size="14" fill="#3b6fd8">통과</text>
+
+  <rect x="880" y="40" width="280" height="110" rx="12" fill="#e8f0ff" stroke="#3b6fd8" stroke-width="2"/>
+  <text x="1020" y="90" font-size="17" font-weight="700" fill="#1f2933" text-anchor="middle">턴 종료</text>
+  <text x="1020" y="118" font-size="14" fill="#52606d" text-anchor="middle">"다 했습니다"</text>
+
+  <!-- 실패 → exit 2 -->
+  <path d="M752 250 H810 V330 H876" fill="none" stroke="#d64545" stroke-width="2" marker-end="url(#ar)"/>
+  <text x="764" y="300" font-size="14" fill="#d64545">실패</text>
+
+  <rect x="880" y="280" width="280" height="100" rx="12" fill="#fdecec" stroke="#d64545" stroke-width="2"/>
+  <text x="1020" y="320" font-size="16" font-weight="700" fill="#1f2933" text-anchor="middle">exit 2로 종료를 막음</text>
+  <text x="1020" y="348" font-size="14" fill="#d64545" text-anchor="middle">오류 앞부분 50줄을 돌려줌</text>
+
+  <!-- 다시 Claude로 -->
+  <path d="M1020 382 V440 H145 V284" fill="none" stroke="#d64545" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#ar)"/>
+  <text x="582" y="468" font-size="14" fill="#52606d" text-anchor="middle">Claude는 타입 오류를 고친 뒤 다시 턴을 끝내려 한다</text>
+</svg>

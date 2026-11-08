@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <rect width="1200" height="660" fill="#ffffff"/>
+  <text x="600" y="54" font-size="26" font-weight="700" fill="#1f2933" text-anchor="middle">tablet-fe 팀 조직도 (비공식)</text>
+  <text x="600" y="84" font-size="15" fill="#7b8794" text-anchor="middle">직함은 많고, 사람은 한 명</text>
+
+  <!-- 나 -->
+  <rect x="420" y="112" width="360" height="128" rx="16" fill="#eef3fd" stroke="#3b6fd8" stroke-width="2"/>
+  <circle cx="476" cy="176" r="30" fill="#ffd9a8" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="466" cy="170" r="3" fill="#1f2933"/><circle cx="486" cy="170" r="3" fill="#1f2933"/>
+  <path d="M464 186 q12 8 24 0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <path d="M500 152 l8 -8 M506 160 l10 -4" stroke="#7b8794" stroke-width="2" stroke-linecap="round"/>
+  <text x="522" y="150" font-size="21" font-weight="700" fill="#1f2933">나</text>
+  <text x="522" y="176" font-size="14" fill="#3e4c59">저장소 책임 · 기획 · 규칙 담당</text>
+  <text x="522" y="198" font-size="14" fill="#3e4c59">리뷰 승인 · 수동 테스트(QA)</text>
+  <text x="522" y="220" font-size="14" fill="#3e4c59">커밋 버튼 누르는 사람</text>
+
+  <!-- 연결선 -->
+  <path d="M600 240 V282 M150 282 H1050 M150 282 V312 M450 282 V312 M750 282 V312 M1050 282 V312" fill="none" stroke="#9aa5b1" stroke-width="2"/>
+
+  <!-- Claude -->
+  <rect x="30" y="312" width="240" height="250" rx="16" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <rect x="110" y="332" width="80" height="64" rx="18" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="134" cy="360" r="4" fill="#1f2933"/><circle cx="166" cy="360" r="4" fill="#1f2933"/>
+  <path d="M136 376 h28" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <path d="M84 350 l-14 -6 M84 366 l-18 0 M84 382 l-14 6" stroke="#3b6fd8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M216 350 l14 -6 M216 366 l18 0 M216 382 l14 6" stroke="#3b6fd8" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="150" y="428" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">Claude</text>
+  <text x="150" y="456" font-size="14" fill="#3e4c59" text-anchor="middle">코드 담당</text>
+  <text x="150" y="480" font-size="14" fill="#3e4c59" text-anchor="middle">손이 아주 빠름</text>
+  <text x="150" y="514" font-size="13" fill="#d64545" text-anchor="middle">특이사항: 세션이 끝나면</text>
+  <text x="150" y="534" font-size="13" fill="#d64545" text-anchor="middle">어제 일을 다 잊음</text>
+
+  <!-- code-reviewer -->
+  <rect x="330" y="312" width="240" height="250" rx="16" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <rect x="410" y="332" width="80" height="64" rx="18" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="434" cy="362" r="11" fill="none" stroke="#1f2933" stroke-width="2"/><circle cx="466" cy="362" r="11" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M445 362 h10" stroke="#1f2933" stroke-width="2"/>
+  <circle cx="434" cy="362" r="3" fill="#1f2933"/><circle cx="466" cy="362" r="3" fill="#1f2933"/>
+  <path d="M438 384 q12 -5 24 0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <text x="450" y="428" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">code-reviewer</text>
+  <text x="450" y="456" font-size="14" fill="#3e4c59" text-anchor="middle">diff만 읽는 리뷰어</text>
+  <text x="450" y="480" font-size="14" fill="#3e4c59" text-anchor="middle">맥락은 일부러 모름</text>
+  <text x="450" y="514" font-size="13" fill="#d64545" text-anchor="middle">특이사항: 지적만 하고</text>
+  <text x="450" y="534" font-size="13" fill="#d64545" text-anchor="middle">고쳐 주지는 않음</text>
+
+  <!-- 위키 -->
+  <rect x="630" y="312" width="240" height="250" rx="16" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <path d="M712 334 h60 l16 16 v48 h-76 z" fill="#ffffff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M772 334 v16 h16" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M726 362 q6 -6 12 0 M754 362 q6 -6 12 0" fill="none" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <path d="M740 380 h20" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <text x="750" y="428" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">위키</text>
+  <text x="750" y="456" font-size="14" fill="#3e4c59" text-anchor="middle">기억 담당</text>
+  <text x="750" y="480" font-size="14" fill="#3e4c59" text-anchor="middle">Claude가 잊은 이유를 기억함</text>
+  <text x="750" y="514" font-size="13" fill="#d64545" text-anchor="middle">특이사항: 물어보기 전에는</text>
+  <text x="750" y="534" font-size="13" fill="#d64545" text-anchor="middle">먼저 말을 걸지 않음</text>
+
+  <!-- Stop 훅 -->
+  <rect x="930" y="312" width="240" height="250" rx="16" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <rect x="1010" y="340" width="80" height="56" rx="14" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <path d="M1004 344 q46 -30 92 0 z" fill="#3e4c59" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="1050" cy="331" r="4" fill="#f0b429"/>
+  <path d="M1028 364 h10 M1062 364 h10" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M1040 382 h20" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
+  <text x="1050" y="428" font-size="19" font-weight="700" fill="#1f2933" text-anchor="middle">Stop 훅</text>
+  <text x="1050" y="456" font-size="14" fill="#3e4c59" text-anchor="middle">경비 담당 (tsc)</text>
+  <text x="1050" y="480" font-size="14" fill="#3e4c59" text-anchor="middle">출근 473번</text>
+  <text x="1050" y="514" font-size="13" fill="#d64545" text-anchor="middle">특이사항: 막아 세운 적은</text>
+  <text x="1050" y="534" font-size="13" fill="#d64545" text-anchor="middle">아직 0번</text>
+
+  <text x="600" y="606" font-size="14" fill="#7b8794" text-anchor="middle">* 실제 인원 1명. Stop 훅 숫자는 기록이 남은 9월 28일 ~ 10월 28일 기준</text>
+</svg>

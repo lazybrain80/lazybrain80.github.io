@@ -1,0 +1,104 @@
+---
+// 실제 대화를 옮긴 조각. 말한 사람마다 말풍선 하나로 그린다. from: me(나) | claude | reviewer(code-reviewer 서브에이전트)
+//   <Chat caption="10월 14일 세션" messages={[
+//     { from: 'me', text: 'EV6 -> 넥쏘' },
+//     { from: 'claude', text: '`CAR_HEROS` 목록을 그대로 씁니다.' },
+//   ]} />
+// text 안의 `백틱`은 인라인 코드로, 줄바꿈은 그대로 보인다. 생략한 부분은 '…'로 적는다.
+interface Message {
+	from: 'me' | 'claude' | 'reviewer';
+	text: string;
+}
+
+interface Props {
+	messages: Message[];
+	caption?: string;
+}
+
+const { messages, caption } = Astro.props;
+const label = { me: '나', claude: 'Claude', reviewer: 'code-reviewer' } as const;
+
+// 백틱으로 감싼 부분만 code로 나눈다
+const segments = (text: string) =>
+	text.split(/(`[^`]+`)/g).map((part) =>
+		part.startsWith('`') && part.endsWith('`') && part.length > 1
+			? { code: true, value: part.slice(1, -1) }
+			: { code: false, value: part },
+	);
+---
+
+<figure class="chat">
+	<ol>
+		{
+			messages.map((m) => (
+				<li class={m.from}>
+					<span class="who">{label[m.from]}</span>
+					<p>{segments(m.text).map((s) => (s.code ? <code>{s.value}</code> : s.value))}</p>
+				</li>
+			))
+		}
+	</ol>
+	{caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<style>
+	.chat {
+		margin: 2rem 0;
+	}
+	ol {
+		display: grid;
+		gap: 0.9rem;
+		margin: 0;
+		padding: 1.1rem;
+		list-style: none;
+		border: 1px solid var(--border);
+		border-radius: var(--radius);
+		background: var(--bg-subtle);
+	}
+	li {
+		display: grid;
+		gap: 0.25rem;
+		max-width: 88%;
+	}
+	li.me {
+		justify-self: end;
+		text-align: right;
+	}
+	.who {
+		color: var(--text-muted);
+		font-size: 0.78rem;
+		font-weight: 600;
+	}
+	p {
+		margin: 0;
+		padding: 0.6rem 0.9rem;
+		border-radius: var(--radius);
+		font-size: 0.93rem;
+		line-height: 1.65;
+		white-space: pre-line;
+		text-align: left;
+	}
+	.me p {
+		background: var(--accent-soft);
+		border: 1px solid transparent;
+	}
+	.claude p,
+	.reviewer p {
+		background: var(--bg);
+		border: 1px solid var(--border);
+	}
+	.reviewer p {
+		border-style: dashed;
+	}
+	figcaption {
+		margin-top: 0.6rem;
+		color: var(--text-muted);
+		font-size: 0.88rem;
+		text-align: center;
+	}
+	@media (max-width: 480px) {
+		li {
+			max-width: 100%;
+		}
+	}
+</style>

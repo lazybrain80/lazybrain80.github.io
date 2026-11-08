@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#52606d"/>
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3b6fd8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="600" fill="#ffffff"/>
+
+  <!-- 스키마 -->
+  <rect x="260" y="30" width="680" height="96" rx="12" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="284" y="66" font-size="13" font-weight="700" fill="#7b8794">스키마</text>
+  <text x="284" y="96" font-size="17" font-weight="700" fill="#1f2933">SCHEMA.md</text>
+  <text x="440" y="96" font-size="14" fill="#52606d">위키를 어떻게 쓰고 고칠지 정한 규약 · 바꿀 때는 사람과 합의</text>
+
+  <line x1="600" y1="128" x2="600" y2="170" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+
+  <!-- 위키 -->
+  <rect x="260" y="174" width="680" height="190" rx="12" fill="#e8f0ff" stroke="#3b6fd8" stroke-width="2"/>
+  <text x="284" y="208" font-size="13" font-weight="700" fill="#3b6fd8">위키</text>
+  <text x="284" y="238" font-size="17" font-weight="700" fill="#1f2933">.wiki/</text>
+  <text x="360" y="238" font-size="14" fill="#52606d">LLM이 쓰고 관리하고, 사람은 읽으면서 방향을 정한다</text>
+
+  <rect x="284" y="260" width="146" height="44" rx="8" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="357" y="288" font-size="14" fill="#1f2933" text-anchor="middle">overview</text>
+  <rect x="444" y="260" width="146" height="44" rx="8" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="517" y="288" font-size="14" fill="#1f2933" text-anchor="middle">concepts/</text>
+  <rect x="604" y="260" width="146" height="44" rx="8" fill="#ffffff" stroke="#9aa5b1"/>
+  <text x="677" y="288" font-size="14" fill="#1f2933" text-anchor="middle">flows/</text>
+  <rect x="764" y="260" width="152" height="44" rx="8" fill="#ffffff" stroke="#3b6fd8" stroke-width="1.5"/>
+  <text x="840" y="288" font-size="14" font-weight="700" fill="#1f2933" text-anchor="middle">decisions/</text>
+  <text x="284" y="340" font-size="13" fill="#52606d">아키텍처 종합 · 개념 · 실행 흐름 · 대가를 치르고 확정한 결정</text>
+
+  <!-- 원자료 -->
+  <rect x="260" y="440" width="680" height="110" rx="12" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="284" y="474" font-size="13" font-weight="700" fill="#7b8794">원자료</text>
+  <text x="284" y="504" font-size="17" font-weight="700" fill="#1f2933">src/ · .claude/rules/</text>
+  <text x="284" y="532" font-size="14" fill="#52606d">소스 코드와 규칙 문서 · API 계약과 파일 위치의 단일 출처</text>
+
+  <!-- 왼쪽: ingest -->
+  <path d="M240 470 H180 V270 H256" fill="none" stroke="#3b6fd8" stroke-width="2" marker-end="url(#ab)"/>
+  <text x="40" y="350" font-size="15" font-weight="700" fill="#3b6fd8">/wiki-ingest</text>
+  <text x="40" y="376" font-size="13" fill="#52606d">마지막 커밋 이후</text>
+  <text x="40" y="396" font-size="13" fill="#52606d">diff만 보고 갱신</text>
+
+  <!-- 오른쪽: 확인 -->
+  <path d="M944 270 H1020 V470 H944" fill="none" stroke="#52606d" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+  <text x="1036" y="340" font-size="15" font-weight="700" fill="#1f2933">답하기 전</text>
+  <text x="1036" y="366" font-size="13" fill="#52606d">페이지가 밝힌</text>
+  <text x="1036" y="386" font-size="13" fill="#52606d">출처 코드로</text>
+  <text x="1036" y="406" font-size="13" fill="#52606d">다시 확인</text>
+
+  <!-- 가운데: 링크만 -->
+  <line x1="600" y1="366" x2="600" y2="436" stroke="#52606d" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="616" y="408" font-size="13" fill="#52606d">계약·위치는 옮겨 적지 않고 링크만</text>
+</svg>

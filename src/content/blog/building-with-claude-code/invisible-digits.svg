@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="6%" stop-color="#243f6e"/>
+      <stop offset="38%" stop-color="#6688c4"/>
+      <stop offset="68%" stop-color="#6350b1"/>
+      <stop offset="99%" stop-color="#5f99ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="#ffffff"/>
+  <line x1="600" y1="40" x2="600" y2="370" stroke="#e4e7eb" stroke-width="1.5"/>
+
+  <!-- 왼쪽: 수정 전 -->
+  <text x="40" y="62" font-size="20" font-weight="700" fill="#d64545">수정 전</text>
+  <text x="40" y="90" font-size="15" fill="#52606d">숫자를 transform으로 굴려 올림</text>
+
+  <rect x="60" y="130" width="480" height="150" rx="14" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <!-- 투명하게 그려진 숫자 자리 -->
+  <g font-size="64" font-weight="700" fill="none" stroke="#c9d1dc" stroke-width="1.2" stroke-dasharray="5 5">
+    <text x="88" y="228">2024</text>
+    <text x="276" y="228">11</text>
+    <text x="378" y="228">07</text>
+  </g>
+  <g font-size="64" font-weight="700" fill="url(#g)">
+    <text x="246" y="228">.</text>
+    <text x="350" y="228">.</text>
+  </g>
+  <text x="300" y="320" font-size="15" fill="#52606d" text-anchor="middle">점만 남고 숫자는 보이지 않는다</text>
+  <text x="300" y="346" font-size="13" fill="#7b8794" text-anchor="middle">(점선은 숫자가 있어야 할 자리)</text>
+
+  <!-- 오른쪽: 수정 후 -->
+  <text x="640" y="62" font-size="20" font-weight="700" fill="#3b6fd8">수정 후</text>
+  <text x="640" y="90" font-size="15" fill="#52606d">같은 움직임을 margin-top으로 바꿈</text>
+
+  <rect x="660" y="130" width="480" height="150" rx="14" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="688" y="228" font-size="64" font-weight="700" fill="url(#g)">2024.11.07</text>
+  <text x="900" y="320" font-size="15" fill="#52606d" text-anchor="middle">그라데이션 글자가 숫자까지 칠해진다</text>
+
+  <text x="600" y="404" font-size="14" fill="#7b8794" text-anchor="middle">tsc와 eslint는 두 경우 모두 통과했다</text>
+</svg>

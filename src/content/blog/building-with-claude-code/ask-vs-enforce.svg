@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" font-family="Pretendard, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#52606d"/>
+    </marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#3b6fd8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <line x1="600" y1="40" x2="600" y2="580" stroke="#e4e7eb" stroke-width="1.5"/>
+
+  <!-- 왼쪽: 문서로 부탁 -->
+  <text x="40" y="62" font-size="22" font-weight="700" fill="#1f2933">문서로 부탁</text>
+  <text x="40" y="92" font-size="15" fill="#52606d">판단이 필요한 일 · Claude가 읽고 따른다 (대체로)</text>
+
+  <rect x="40" y="124" width="520" height="96" rx="12" fill="#f5f7fa" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="64" y="160" font-size="17" font-weight="700" fill="#1f2933">CLAUDE.md 작업별 표</text>
+  <text x="64" y="190" font-size="14" fill="#52606d">지금 하는 일에 맞는 규칙 파일만 골라 읽게 한다</text>
+
+  <line x1="300" y1="222" x2="300" y2="252" stroke="#52606d" stroke-width="2" marker-end="url(#a)"/>
+
+  <rect x="40" y="256" width="520" height="140" rx="12" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="64" y="292" font-size="17" font-weight="700" fill="#1f2933">.claude/rules/*.md</text>
+  <text x="64" y="322" font-size="14" fill="#52606d">코딩·네이밍 규칙, 금지 사항</text>
+  <text x="64" y="348" font-size="14" fill="#52606d">컴포넌트·상태를 어디에 둘지</text>
+  <text x="64" y="374" font-size="14" fill="#52606d">서버 중계 원칙과 전시장 예외, 코드베이스 지도</text>
+
+  <rect x="40" y="420" width="250" height="120" rx="12" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="62" y="456" font-size="17" font-weight="700" fill="#1f2933">서브에이전트 지시문</text>
+  <text x="62" y="486" font-size="14" fill="#52606d">만드는 쪽과</text>
+  <text x="62" y="510" font-size="14" fill="#52606d">검토하는 쪽을 나눔</text>
+
+  <rect x="310" y="420" width="250" height="120" rx="12" fill="#ffffff" stroke="#c9d1dc" stroke-width="1.5"/>
+  <text x="332" y="456" font-size="17" font-weight="700" fill="#1f2933">.wiki/</text>
+  <text x="332" y="486" font-size="14" fill="#52606d">코드에 남지 않는</text>
+  <text x="332" y="510" font-size="14" fill="#52606d">결정의 이유</text>
+
+  <!-- 오른쪽: 장치로 강제 -->
+  <text x="640" y="62" font-size="22" font-weight="700" fill="#3b6fd8">장치로 강제</text>
+  <text x="640" y="92" font-size="15" fill="#52606d">판단할 거리가 없는 일 · Claude가 잊어도 일어난다</text>
+
+  <rect x="640" y="124" width="520" height="120" rx="12" fill="#e8f0ff" stroke="#3b6fd8" stroke-width="1.5"/>
+  <text x="664" y="160" font-size="17" font-weight="700" fill="#1f2933">PostToolUse 훅 <tspan font-size="14" font-weight="400" fill="#52606d">· 파일을 편집할 때마다</tspan></text>
+  <text x="664" y="192" font-size="14" fill="#1f2933">편집한 파일에 prettier</text>
+  <text x="664" y="218" font-size="14" fill="#1f2933">JS·TS 파일이면 eslint --fix까지</text>
+
+  <rect x="640" y="264" width="520" height="132" rx="12" fill="#e8f0ff" stroke="#3b6fd8" stroke-width="2"/>
+  <text x="664" y="300" font-size="17" font-weight="700" fill="#1f2933">Stop 훅 <tspan font-size="14" font-weight="400" fill="#52606d">· 턴을 끝내려 할 때</tspan></text>
+  <text x="664" y="332" font-size="14" fill="#1f2933">tsc --noEmit으로 타입 검사</text>
+  <text x="664" y="358" font-size="14" fill="#1f2933">실패하면 exit 2로 턴을 끝내지 못하게 함</text>
+  <text x="664" y="382" font-size="13" fill="#7b8794">이미 한 번 막았다면 더 막지 않음 (루프 가드)</text>
+
+  <rect x="640" y="420" width="520" height="120" rx="12" fill="#e8f0ff" stroke="#3b6fd8" stroke-width="1.5"/>
+  <text x="664" y="456" font-size="17" font-weight="700" fill="#1f2933">권한 설정</text>
+  <text x="664" y="488" font-size="14" fill="#1f2933">.env·키 파일 읽기 차단, .env·락파일 쓰기 차단</text>
+  <text x="664" y="514" font-size="14" fill="#1f2933">git push · reset --hard는 매번 사람에게 묻기</text>
+
+  <text x="600" y="598" font-size="14" fill="#7b8794" text-anchor="middle">커밋 전에는 사람이든 에이전트든 pnpm lint와 pnpm build를 통과해야 한다</text>
+</svg>
