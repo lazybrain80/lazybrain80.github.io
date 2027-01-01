@@ -9,7 +9,13 @@ tags:
 project: smolino
 ---
 
+import Video from '../../../components/Video.astro';
+import smolinoStates from './smolino-states.mp4';
+import smolinoStatesPoster from './smolino-states-poster.jpg';
+
 Claude Code의 상태를 보여주는 작은 기기를 만들었습니다. 이름은 Smolino입니다. 보드 화면 속 캐릭터가 Claude Code의 상태를 따라 움직입니다.
+
+<Video src={smolinoStates} poster={smolinoStatesPoster} clip portrait caption="Claude Code가 생각하고 명령을 실행한 뒤 일을 마칠 때까지. 화면 아래 글자가 thinking, working, done으로 바뀐다" />
 
 다만 이 기기에서 승인이나 거부를 할 수는 없습니다. 선택 사항을 작은 화면에 담기에는 무리가 있어서 일단 뺐거든요.
 
