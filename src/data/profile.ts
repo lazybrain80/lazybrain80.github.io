@@ -20,12 +20,12 @@ export interface SkillGroup {
 
 export const profile = {
 	name: 'Heo Dong Uk', // TODO: 표기할 이름 확인
-	headline: '소프트웨어 엔지니어', // TODO: 한 줄 직무 소개
+	headline: '만들고 싶은 건 직접 만드는 풀스택 개발자',
 	intro: '경력과 사이드 프로젝트에서 만든 것, 배운 것을 기록합니다.', // TODO: 2~3문장 자기소개
 	links: {
 		github: 'https://github.com/lazybrain80',
-		email: '', // TODO: 공개할 연락처 이메일 (비워 두면 표시 안 함)
-		linkedin: '', // TODO
+		email: 'lazybrain80@gmail.com', // 비워 두면 표시 안 함
+		linkedin: '', // 비워 두면 표시 안 함
 	},
 };
 
@@ -42,7 +42,9 @@ export const experience: Experience[] = [
 ];
 
 export const skills: SkillGroup[] = [
-	// { category: 'Backend', items: ['Node.js', 'Go'] },
+	{ category: 'Languages', items: ['TypeScript', 'Python'] },
+	{ category: 'Frameworks', items: ['Next.js', 'FastAPI', 'Tailwind CSS'] },
+	{ category: 'Tools', items: ['SQL', 'Docker', 'AWS'] },
 ];
 
 export const SITE_TITLE = profile.name;
