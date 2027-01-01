@@ -24,6 +24,7 @@ export const profile = {
 	intro: '경력과 사이드 프로젝트에서 만든 것, 배운 것을 기록합니다.', // TODO: 2~3문장 자기소개
 	links: {
 		github: 'https://github.com/lazybrain80',
+		x: 'https://x.com/lazybrain8002', // 비워 두면 표시 안 함
 		email: 'lazybrain80@gmail.com', // 비워 두면 표시 안 함
 		linkedin: '', // 비워 두면 표시 안 함
 	},
