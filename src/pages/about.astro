@@ -16,42 +16,42 @@ const projectsOf = (company: string) =>
 	<p>{profile.intro}</p>
 	<SocialLinks />
 
-	<h2 class="section-title">Experience</h2>
 	{
-		experience.length === 0 ? (
-			<p class="empty">경력 정보는 src/data/profile.ts 에 추가합니다.</p>
-		) : (
-			<ol class="timeline">
-				{experience.map((job) => (
-					<li>
-						<div class="job-head">
-							<h3>{job.company}</h3>
-							<span class="muted">{formatPeriod(job.start, job.end)}</span>
-						</div>
-						<p class="role">{job.role}</p>
-						<p>{job.summary}</p>
-						{job.highlights.length > 0 && (
-							<ul>
-								{job.highlights.map((h) => (
-									<li>{h}</li>
-								))}
-							</ul>
-						)}
-						{projectsOf(job.company).length > 0 && (
-							<p class="related">
-								관련 프로젝트:{' '}
-								{projectsOf(job.company).map((p, i) => (
-									<>
-										{i > 0 && ', '}
-										<a href={`/projects/${p.id}/`}>{p.data.title}</a>
-									</>
-								))}
-							</p>
-						)}
-						<Tags items={job.stack} />
-					</li>
-				))}
-			</ol>
+		experience.length > 0 && (
+			<>
+				<h2 class="section-title">Experience</h2>
+				<ol class="timeline">
+					{experience.map((job) => (
+						<li>
+							<div class="job-head">
+								<h3>{job.company}</h3>
+								<span class="muted">{formatPeriod(job.start, job.end)}</span>
+							</div>
+							<p class="role">{job.role}</p>
+							<p>{job.summary}</p>
+							{job.highlights.length > 0 && (
+								<ul>
+									{job.highlights.map((h) => (
+										<li>{h}</li>
+									))}
+								</ul>
+							)}
+							{projectsOf(job.company).length > 0 && (
+								<p class="related">
+									관련 프로젝트:{' '}
+									{projectsOf(job.company).map((p, i) => (
+										<>
+											{i > 0 && ', '}
+											<a href={`/projects/${p.id}/`}>{p.data.title}</a>
+										</>
+									))}
+								</p>
+							)}
+							<Tags items={job.stack} />
+						</li>
+					))}
+				</ol>
+			</>
 		)
 	}
 
