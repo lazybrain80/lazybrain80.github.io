@@ -1,9 +1,10 @@
 ---
 import { profile } from '../data/profile';
 
-const { github, email, linkedin } = profile.links;
+const { github, x, email, linkedin } = profile.links;
 const links = [
 	github && { label: 'GitHub', href: github },
+	x && { label: 'X', href: x },
 	linkedin && { label: 'LinkedIn', href: linkedin },
 	email && { label: 'Email', href: `mailto:${email}` },
 	{ label: 'RSS', href: '/rss.xml' },
